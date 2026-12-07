@@ -63,6 +63,3 @@ Passionate about turning data into actionable insights through analytics, visual
   </a>
 </p>
 
-بص عايز احدث الريدمي ده بقا 
-انا حاليا اصبحت عارف كل التوولز بتاعت ال الداتا يعتبر بايون سكول باور اكسل 
-وتابلو بين يعني اني عندي خبره
